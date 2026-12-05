@@ -2,7 +2,7 @@
   description = "Minimal NixOS setup with MangoWM, Kitty and Firefox";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     mangowm = {
       url = "github:mangowm/mango";
